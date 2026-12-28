@@ -22,7 +22,7 @@ export const CONFIG: ProfileConfig = {
   // Drop your files in public/assets/... to automatically activate them
   emailPlaceholder: "jayasurya2006rjs@gmail.com", // Replace with your real email, e.g. "jayasurya.ece@example.com"
   resumePdfPath: "./assets/resume/Jayasurya_R_Resume.pdf",
-  photoPath: "./assets/profile/jayasurya_r.jpg",
+  photoPath: `${import.meta.env.BASE_URL}assets/profile/jayasurya_r.jpg`,
 
   socials: {
     github: {
